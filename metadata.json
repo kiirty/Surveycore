@@ -1,0 +1,6 @@
+{
+  "name": "SurveyCore",
+  "description": "Enterprise CSAT & Survey Campaign Architect with live interactive builders, presets library, and diagnostics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
